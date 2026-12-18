@@ -1,0 +1,6 @@
+scenario,dns,tcp,login
+rdp_disabled,pass,fail,not_tested
+unauthorized_user,pass,pass,denied
+authorized_user,pass,pass,success
+firewall_block,pass,fail,not_tested
+firewall_recovery,pass,pass,not_tested
